@@ -1,18 +1,13 @@
 {
-  "name": "RStudio via Rocker",
-  "image": "rocker/verse:latest",
-
-  "remoteEnv": {
-    "PASSWORD": "rstudio"
-  },
+  "name": "R-devcontainer",
+  "image": "ghcr.io/rocker-org/devcontainer/r-ver:latest",
 
   "forwardPorts": [8787],
+
   "portsAttributes": {
     "8787": {
       "label": "RStudio",
       "onAutoForward": "openBrowser"
     }
-  },
-
-  "remoteUser": "rstudio"
+  }
 }
