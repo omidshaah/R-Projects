@@ -1,0 +1,18 @@
+{
+  "name": "RStudio via Rocker",
+  "image": "rocker/verse:latest",
+
+  "remoteEnv": {
+    "PASSWORD": "rstudio"
+  },
+
+  "forwardPorts": [8787],
+  "portsAttributes": {
+    "8787": {
+      "label": "RStudio",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "remoteUser": "rstudio"
+}
